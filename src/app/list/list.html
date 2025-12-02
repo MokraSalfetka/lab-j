@@ -1,0 +1,15 @@
+<div id="frame">
+  <div>List component</div>
+  <div>
+    <input type="text" [(ngModel)]="inputText" placeholder="Enter text" />
+    <button (click)="inputToArray()">Dodaj</button>
+  </div>
+
+  <ul>
+    <!-- Angular equivalent of your @for loop -->
+    <li *ngFor="let el of elements; let i = index">
+      {{ el }}
+      <a href="#" (click)="remove(i)">usun</a>
+    </li>
+  </ul>
+</div>
